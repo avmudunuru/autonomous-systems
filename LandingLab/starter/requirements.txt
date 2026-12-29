@@ -1,0 +1,5 @@
+# For Python 3.12 on an Apple Silicon Mac.
+gymnasium[box2d]==1.4.0
+numpy==2.3.5
+torch==2.11.0
+stable-baselines3==2.9.2

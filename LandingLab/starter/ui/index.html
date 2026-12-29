@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Landing Lab</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+ <div class="wrap top">
+  <div class="brand"><svg width="33" height="34" viewBox="0 0 36 36" aria-hidden="true"><path fill="#18262e" d="M2 29 18 2l16 27-16-8z"/><path fill="#f26737" d="m18 24-6 3 6 8 6-8z"/></svg>Landing Lab</div>
+  <nav><button id="v1" data-v="v1"><b>V1</b> Reward shaping</button><button id="v2" data-v="v2"><b>V2</b> Fault testing</button></nav>
+  <div class="space"></div>
+  <span class="status" id="status">Local simulator</span>
+  <button class="help" id="help" title="Quick start" aria-label="Quick start">?</button>
+ </div>
+</header>
+<main class="wrap">
+ <section class="title">
+  <div><h1 id="title">Reward shaping</h1><p id="intro"></p></div>
+  <div class="actions">
+   <button class="button" id="training"><svg viewBox="0 0 24 24"><path d="m3 16 6-6 4 4 8-9M14 5h7v7M3 21h18"/></svg>Train pilot</button>
+   <button class="button dark" id="test"><svg viewBox="0 0 24 24"><path d="M7 4h12v17H5V4h2m4 6 2 2 4-5M9 16h6"/></svg>Run tests</button>
+  </div>
+ </section>
+ <div id="notice" hidden role="status"></div>
+ <div class="stage">
+  <div class="monitor">
+   <div class="view"><canvas id="scene" width="1600" height="900" aria-label="Flight replay with altitude, velocity, attitude and pilot decisions"></canvas>
+   <div id="waiting" hidden>Simulating…</div></div>
+   <div class="transport">
+    <button class="play" id="play" title="Play or pause (space)" aria-label="Play"></button>
+    <button id="reset" aria-label="Rewind" title="Rewind"><svg viewBox="0 0 24 24"><path d="M4 11a8 8 0 1 1 1 6M4 4v7h7"/></svg></button>
+    <span class="clock" id="clock"></span>
+    <input type="range" id="seek" min="0" max="100" value="0" aria-label="Seek through flight">
+    <select id="speed" aria-label="Playback speed"><option value=".25">0.25×</option><option value=".5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option><option value="4">4×</option></select>
+    <button id="record" title="Save a video of the whole flight" aria-label="Record flight"><span></span>Record</button>
+   </div>
+  </div>
+  <aside class="card controls">
+   <div class="row"><h2>Flight setup</h2><span id="modeTag" class="tag"></span></div>
+   <div id="scenarioBar" hidden>
+    <label for="scenario">Scenario</label>
+    <div class="row"><select id="scenario" class="input"></select><button class="button" id="tune" aria-label="Adjust conditions" title="Adjust conditions"><svg viewBox="0 0 24 24"><path d="M3 7h4m4 0h10M3 17h9m4 0h5"/><circle cx="9" cy="7" r="2.4"/><circle cx="14" cy="17" r="2.4"/></svg></button></div>
+    <p id="condition"></p>
+   </div>
+   <div class="pilotSection">
+    <label for="pilot">Pilot</label>
+    <select class="input" id="pilot"></select>
+    <div class="explain"><strong id="explainName"></strong><p id="explain"></p></div>
+   </div>
+   <div>
+    <label for="seed">Starting seed</label>
+    <div class="row">
+     <input id="seed" type="number" min="0" max="2147483647" class="input" value="10002">
+     <button class="button" id="shuffle" title="Pick another seed" aria-label="Pick another starting seed"><svg viewBox="0 0 24 24"><path d="M3 5h3c4 0 8 14 12 14h3m-4-4 4 4-4 4M3 19h3q1.5 0 4-4m4-6q2-4 4-4h3m-4-4 4 4-4 4"/></svg></button>
+    </div>
+   </div>
+   <div class="comparison">
+    <label class="toggle"><input type="checkbox" id="compare"><span></span>Compare two pilots</label>
+    <select class="input" id="other" aria-label="Second pilot" hidden></select>
+   </div>
+   <button class="button primary" id="launch"><svg viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 3v18l15-9z"/></svg>Fly again</button>
+  </aside>
+ </div>
+ <section class="card data" id="readings" hidden>
+  <div class="row between"><h2>Sensor check</h2><span id="health" class="tag"></span></div><div id="telemetry"></div>
+  <div id="graph"></div>
+ </section>
+ <section class="card data" id="data">
+  <div class="row between"><div><h2 id="resultTitle">Test results</h2><p id="testDesc"></p></div><div class="row links"><select id="filter" class="input" aria-label="Results scenario" hidden></select><button id="download" class="button">Save CSV ↓</button></div></div>
+  <div class="table"><table><thead id="head"></thead><tbody id="body"></tbody></table></div>
+  <div class="note" id="note"></div>
+ </section>
+ <details class="card data" id="details"><summary>Training curves</summary><div id="curves"></div>
+ <p>Each point averages up to 100 recent training episodes. Curves are individually scaled. Different bonus rules change this number. Use the original scores above to compare pilots.</p></details>
+ <footer><span>Landing Lab &nbsp; / &nbsp; Gymnasium · LunarLander-v3</span><button id="trace">Download flight telemetry ↓</button></footer>
+</main>
+<dialog id="dialog"><div class="row between"><h2 id="dtitle"></h2><button id="close" aria-label="Close">×</button></div><div id="dbody"></div></dialog>
+<div id="toast" hidden role="alert"></div>
+<script id="embedded"></script>
+<script src="scene.js"></script><script src="app.js"></script>
+</body>
+</html>

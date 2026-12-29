@@ -1,0 +1,14 @@
+{
+  "version": "v1",
+  "pilots": [
+    "repeat/baseline",
+    "repeat/time",
+    "repeat/hover",
+    "repeat/fixed"
+  ],
+  "first_seed": 10000,
+  "trials": 50,
+  "scenarios": {
+    "nominal": {}
+  }
+}

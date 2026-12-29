@@ -1,0 +1,6 @@
+scenario,controller,count,landings,rested,timeouts,pad_rate,score,training_score,seconds,fuel,offset,contacts,contact_speed,sensor_exposed
+nominal,random,50,0,0,0,0.0,-175.49,-175.49,1.756,8.033,4.739,47,11.592,0
+nominal,baseline,50,48,48,0,96.0,262.4,262.4,5.709,40.475,0.419,50,1.516,0
+nominal,time,50,47,49,0,94.0,258.426,252.187,6.24,43.477,0.725,50,1.327,0
+nominal,hover,50,0,0,49,0.0,-39.431,916.789,19.956,184.638,2.873,0,,0
+nominal,fixed,50,50,50,0,100.0,270.064,264.867,5.544,41.938,0.453,50,1.183,0

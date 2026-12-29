@@ -1,0 +1,28 @@
+LANDING LAB    /    START HERE
+
+1   Open LandingLab_Preview.html in a browser. Choose Start flight.
+    No downloads or training are needed to replay these examples.
+
+2   Try V1 first. Choose Hover bonus. Turn on Compare two pilots and
+    select Progress reward. Watch the two scores as the clock runs.
+    The second flight stays on its last frame after it finishes.
+
+3   For a live simulation on your Mac, open Terminal. Type cd followed
+    by a space, drag the unzipped LandingLab folder into Terminal and
+    press Return. Now type the next line and press Return.
+
+    bash V1.command
+
+    If you already have uv or Python 3.12, the launcher handles setup.
+    If you have neither, the README has installation instructions.
+    Allow time for the first download. Keep Terminal open.
+
+4   Later, click the V2 tab or use bash V2.command in the same folder.
+    The two versions store models and results in separate folders.
+
+5   See README.md for the guided experiments, and EXPERIMENTS.md for
+    measured outcomes, testing methods, code changes and limitations.
+    The examples folder includes a 24-second comparison video.
+
+To stop the local app, press Control+C in Terminal.
+

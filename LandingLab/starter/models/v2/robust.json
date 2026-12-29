@@ -1,0 +1,19 @@
+{
+  "version": "v2",
+  "mode": "robust",
+  "algorithm": "PPO",
+  "parameters": {
+    "n_steps": 256,
+    "batch_size": 128,
+    "n_epochs": 5,
+    "learning_rate": 0.00025,
+    "gamma": 0.995,
+    "gae_lambda": 0.97,
+    "ent_coef": 0.006,
+    "seed": 314,
+    "device": "cpu"
+  },
+  "requested_steps": 614400,
+  "start_from": "v1/baseline",
+  "actual_steps": 614400
+}

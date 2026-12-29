@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="824" viewBox="0 0 1080 824" role="img" aria-labelledby="t d">
+<title id="t">On-pad landings in 12 simulated scenarios</title>
+<desc id="d">Nominal 289 of 300. Vertical speed freeze 289 of 300. Altitude freeze 289 of 300. Altitude bias 289 of 300. 25% thrust loss 287 of 300. 50% thrust loss 1 of 300. Fuel limit 40 35 of 300. Fuel limit 22 0 of 300. Wind and turbulence 141 of 300. Low gravity 217 of 300. Lateral impulse 222 of 300. Combined faults 250 of 300</desc>
+<rect width="1080" height="824" fill="#f6f8f9"/>
+<g font-family="DejaVu Sans,Arial,sans-serif" fill="#172e42">
+<text x="48" y="48" font-size="17" fill="#006b66" font-weight="700" text-anchor="start">LANDING LAB    /    V2</text>
+<text x="48" y="96" font-size="35" fill="#172e42" font-weight="700" text-anchor="start">How often did the lander reach the pad?</text>
+<text x="48" y="135" font-size="20" fill="#465d71" font-weight="400" text-anchor="start">Three retrained pilots with the observer. Each flew the same 100 starts per scenario.</text>
+<text x="338.0" y="184" font-size="17" fill="#516a7b" font-weight="400" text-anchor="middle">0</text>
+<path d="M338.0 196V748" stroke="#cedae1" stroke-width="1"/>
+<text x="518.0" y="184" font-size="17" fill="#516a7b" font-weight="400" text-anchor="middle">100</text>
+<path d="M518.0 196V748" stroke="#cedae1" stroke-width="1"/>
+<text x="698.0" y="184" font-size="17" fill="#516a7b" font-weight="400" text-anchor="middle">200</text>
+<path d="M698.0 196V748" stroke="#cedae1" stroke-width="1"/>
+<text x="878.0" y="184" font-size="17" fill="#516a7b" font-weight="400" text-anchor="middle">300</text>
+<path d="M878.0 196V748" stroke="#cedae1" stroke-width="1"/>
+<text x="48" y="229" font-size="21" fill="#172e42" font-weight="400" text-anchor="start">Nominal</text>
+<rect x="338" y="213" width="520.2" height="18" fill="#007870"/>
+<text x="1022" y="229" font-size="21" fill="#007870" font-weight="700" text-anchor="end">289 / 300</text>
+<text x="48" y="275" font-size="21" fill="#172e42" font-weight="400" text-anchor="start">Vertical speed freeze</text>
+<rect x="338" y="259" width="520.2" height="18" fill="#007870"/>
+<text x="1022" y="275" font-size="21" fill="#007870" font-weight="700" text-anchor="end">289 / 300</text>
+<text x="48" y="321" font-size="21" fill="#172e42" font-weight="400" text-anchor="start">Altitude freeze</text>
+<rect x="338" y="305" width="520.2" height="18" fill="#007870"/>
+<text x="1022" y="321" font-size="21" fill="#007870" font-weight="700" text-anchor="end">289 / 300</text>
+<text x="48" y="367" font-size="21" fill="#172e42" font-weight="400" text-anchor="start">Altitude bias</text>
+<rect x="338" y="351" width="520.2" height="18" fill="#007870"/>
+<text x="1022" y="367" font-size="21" fill="#007870" font-weight="700" text-anchor="end">289 / 300</text>
+<text x="48" y="413" font-size="21" fill="#172e42" font-weight="700" text-anchor="start">25% thrust loss</text>
+<rect x="338" y="397" width="516.6" height="18" fill="#ae4720"/>
+<text x="1022" y="413" font-size="21" fill="#ae4720" font-weight="700" text-anchor="end">287 / 300</text>
+<text x="48" y="459" font-size="21" fill="#172e42" font-weight="700" text-anchor="start">50% thrust loss</text>
+<rect x="338" y="443" width="1.8" height="18" fill="#ae4720"/>
+<text x="1022" y="459" font-size="21" fill="#ae4720" font-weight="700" text-anchor="end">1 / 300</text>
+<text x="48" y="505" font-size="21" fill="#172e42" font-weight="400" text-anchor="start">Fuel limit 40</text>
+<rect x="338" y="489" width="63.0" height="18" fill="#007870"/>
+<text x="1022" y="505" font-size="21" fill="#007870" font-weight="700" text-anchor="end">35 / 300</text>
+<text x="48" y="551" font-size="21" fill="#172e42" font-weight="400" text-anchor="start">Fuel limit 22</text>
+<rect x="338" y="535" width="0.0" height="18" fill="#007870"/>
+<text x="1022" y="551" font-size="21" fill="#007870" font-weight="700" text-anchor="end">0 / 300</text>
+<text x="48" y="597" font-size="21" fill="#172e42" font-weight="400" text-anchor="start">Wind and turbulence</text>
+<rect x="338" y="581" width="253.8" height="18" fill="#007870"/>
+<text x="1022" y="597" font-size="21" fill="#007870" font-weight="700" text-anchor="end">141 / 300</text>
+<text x="48" y="643" font-size="21" fill="#172e42" font-weight="400" text-anchor="start">Low gravity</text>
+<rect x="338" y="627" width="390.6" height="18" fill="#007870"/>
+<text x="1022" y="643" font-size="21" fill="#007870" font-weight="700" text-anchor="end">217 / 300</text>
+<text x="48" y="689" font-size="21" fill="#172e42" font-weight="400" text-anchor="start">Lateral impulse</text>
+<rect x="338" y="673" width="399.6" height="18" fill="#007870"/>
+<text x="1022" y="689" font-size="21" fill="#007870" font-weight="700" text-anchor="end">222 / 300</text>
+<text x="48" y="735" font-size="21" fill="#172e42" font-weight="400" text-anchor="start">Combined faults</text>
+<rect x="338" y="719" width="450.0" height="18" fill="#007870"/>
+<text x="1022" y="735" font-size="21" fill="#007870" font-weight="700" text-anchor="end">250 / 300</text>
+<text x="48" y="793" font-size="18" fill="#465d71" font-weight="400" text-anchor="start">Counts include only local runs. Each landing required a full stop inside the pad.</text>
+</g></svg>
