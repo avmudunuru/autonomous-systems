@@ -12,9 +12,9 @@ My first map was a clump of dots. I had been adding scans together as if the sen
 | :---: | :---: |
 | ![An early point cloud with all scans piled together](CARLA/figures/early-map.webp) | ![Aligned LiDAR points outline the street and nearby buildings](CARLA/figures/lidar-map.png) |
 
-I compared four mapping strategies in CARLA. My switching rule used LiDAR throughout the drive and added depth and semantic labels in clear weather. In the study’s changing-weather runs, the reported **modeled energy cost was 32.68% lower** for switching than for continuous fusion. The two versions of the code count covered cells differently, so I’d use a common definition before drawing a conclusion about the coverage tradeoff.
+I kept LiDAR active and added depth and semantic labels when the weather cleared. In changing weather, the paper reports **32.68% lower modeled energy cost** for this strategy than for continuous fusion. Both energy programs use the same reference power. The two mapping programs count covered cells differently, so comparing their coverage would require a common rule.
 
-[Read the study](CARLA/paper.pdf) · [See the four maps](CARLA/README.md#four-maps-of-one-route) · [Open the eight mapping programs](CARLA/README.md#mapping-programs) · [Check the cost calculation](CARLA/analysis/compare.py)
+[Read the paper](CARLA/paper.pdf) · [See the four maps](CARLA/README.md#four-maps-of-one-route) · [Mapping and energy code](CARLA/README.md#mapping-programs) · [Weather controls](CARLA/README.md#weather-and-world-controls) · [Check the calculations](CARLA/analysis/compare.py)
 
 ## Landing Lab
 
@@ -39,8 +39,8 @@ The [alignment example](CARLA/src/alignment_demo.py) also uses NumPy. The [offli
 
 ## Contributions and sources
 
-I set up the CARLA experiments, tested the mapping pipelines, analyzed the results and wrote the paper with mentorship from coauthor Pouyan Firouzabadi. The [CARLA folder](CARLA/) includes four pairs of capture and map-building programs, the paper, figures, data tables and an alignment demo. The original scans, separate weather controller and energy logging code are outside this archive.
+I set up the CARLA experiments, tested the mapping pipelines, analyzed the results and wrote the paper with mentorship from coauthor Pouyan Firouzabadi. The [CARLA folder](CARLA/) contains the eight mapping programs, four energy loggers, five weather and world controls, paper, figures, aggregate tables and an alignment demo. The original sensor frames and per-run timing logs are outside the archive.
 
 For Landing Lab, I used a supplied simulator, designed my own tests, trained pilots and analyzed their flights. I kept the starter code, sample weights and example results in a separate [starter folder](LandingLab/starter/). The local exports document **15 trained runs and 4,800 evaluation flights**.
 
-I used OpenAI’s ChatGPT to help draft and debug CARLA code and to prepare the Landing Lab starter kit. ChatGPT and Codex helped organize this repository, format the original scripts, write the verification scripts and prepare the chart and documentation. Each project README explains what is included and how to interpret it.
+I used OpenAI’s ChatGPT to help draft and debug CARLA code and to prepare the Landing Lab starter kit. ChatGPT and Codex helped organize this repository, write the verification scripts and prepare the chart and documentation. Each project README explains what is included and how to interpret it.
