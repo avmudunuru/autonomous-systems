@@ -1,5 +1,0 @@
-# Install the CARLA 0.9.16 Python API that matches your simulator separately.
-# Only NumPy is needed for the offline alignment example.
-numpy
-pygame
-open3d

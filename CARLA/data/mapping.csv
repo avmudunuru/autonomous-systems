@@ -1,5 +1,0 @@
-method,translation_rpe_m,rotation_rpe_deg,free_space_coverage_pct,density_cv,jaccard_overlap
-lidar,0.00296,0.05412,48.331,1.408,0.138
-depth_semantic,0.09015,0.43818,40.328,2.048,0.0733
-continuous_fusion,0.039187,0.19371,58.182,1.451,0.000
-switching,0.04524,0.07907,46.975,1.405,0.142
